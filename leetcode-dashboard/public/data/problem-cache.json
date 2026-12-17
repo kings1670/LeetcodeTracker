@@ -12937,5 +12937,430 @@
       "Simulation",
       "Ordered Set"
     ]
+  },
+  "check-if-it-is-a-straight-line": {
+    "questionId": "1349",
+    "title": "Check If It Is a Straight Line",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Array",
+      "Math",
+      "Geometry"
+    ]
+  },
+  "minimum-cost-to-move-chips-to-the-same-position": {
+    "questionId": "1329",
+    "title": "Minimum Cost to Move Chips to The Same Position",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Array",
+      "Math",
+      "Greedy"
+    ]
+  },
+  "minimum-subsequence-in-non-increasing-order": {
+    "questionId": "1519",
+    "title": "Minimum Subsequence in Non-Increasing Order",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  "three-divisors": {
+    "questionId": "2083",
+    "title": "Three Divisors",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Math",
+      "Enumeration",
+      "Number Theory",
+      "Prime Factorization",
+      "Sieve Theory"
+    ]
+  },
+  "smallest-string-with-swaps": {
+    "questionId": "1308",
+    "title": "Smallest String With Swaps",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Sorting"
+    ]
+  },
+  "check-if-all-as-appears-before-all-bs": {
+    "questionId": "2243",
+    "title": "Check if All A's Appears Before All B's",
+    "difficulty": "Easy",
+    "topicTags": [
+      "String"
+    ]
+  },
+  "count-fertile-pyramids-in-a-land": {
+    "questionId": "2193",
+    "title": "Count Fertile Pyramids in a Land",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ]
+  },
+  "subsequence-after-one-replacement": {
+    "questionId": "4346",
+    "title": "Subsequence After One Replacement",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Two Pointers",
+      "String"
+    ]
+  },
+  "replace-elements-in-an-array": {
+    "questionId": "2388",
+    "title": "Replace Elements in an Array",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Hash Table",
+      "Simulation"
+    ]
+  },
+  "minimum-number-of-food-buckets-to-feed-the-hamsters": {
+    "questionId": "2191",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "difficulty": "Medium",
+    "topicTags": [
+      "String",
+      "Dynamic Programming",
+      "Greedy"
+    ]
+  },
+  "resulting-string-after-adjacent-removals": {
+    "questionId": "3860",
+    "title": "Resulting String After Adjacent Removals",
+    "difficulty": "Medium",
+    "topicTags": [
+      "String",
+      "Stack",
+      "Simulation"
+    ]
+  },
+  "sort-items-by-groups-respecting-dependencies": {
+    "questionId": "1309",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Graph Theory",
+      "Topological Sort",
+      "Directed Acyclic Graph"
+    ]
+  },
+  "ugly-number-iii": {
+    "questionId": "1307",
+    "title": "Ugly Number III",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Math",
+      "Binary Search",
+      "Combinatorics",
+      "Number Theory",
+      "Least Common Multiple",
+      "Euclidean Algorithm",
+      "Greatest Common Divisor",
+      "Inclusion-Exclusion Principle"
+    ]
+  },
+  "apply-discount-every-n-orders": {
+    "questionId": "1459",
+    "title": "Apply Discount Every n Orders",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Hash Table",
+      "Design"
+    ]
+  },
+  "process-restricted-friend-requests": {
+    "questionId": "2198",
+    "title": "Process Restricted Friend Requests",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Union-Find",
+      "Graph Theory"
+    ]
+  },
+  "maximum-number-of-items-from-sale-ii": {
+    "questionId": "3745",
+    "title": "Maximum Number of Items From Sale II",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Heap (Priority Queue)"
+    ]
+  },
+  "smallest-unique-subarray": {
+    "questionId": "4105",
+    "title": "Smallest Unique Subarray",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Array",
+      "Hash Table",
+      "Binary Search",
+      "Rolling Hash",
+      "Suffix Array",
+      "Hash Function"
+    ]
+  },
+  "maximum-subarray-with-equal-products": {
+    "questionId": "3702",
+    "title": "Maximum Subarray With Equal Products",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Array",
+      "Math",
+      "Sliding Window",
+      "Enumeration",
+      "Number Theory"
+    ]
+  },
+  "product-of-the-last-k-numbers": {
+    "questionId": "1477",
+    "title": "Product of the Last K Numbers",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Math",
+      "Design",
+      "Data Stream",
+      "Prefix Sum"
+    ]
+  },
+  "minimum-score-by-changing-two-elements": {
+    "questionId": "2706",
+    "title": "Minimum Score by Changing Two Elements",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  "minimum-changes-to-make-k-semi-palindromes": {
+    "questionId": "2879",
+    "title": "Minimum Changes to Make K Semi-palindromes",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Two Pointers",
+      "String",
+      "Dynamic Programming"
+    ]
+  },
+  "calculate-digit-sum-of-a-string": {
+    "questionId": "2361",
+    "title": "Calculate Digit Sum of a String",
+    "difficulty": "Easy",
+    "topicTags": [
+      "String",
+      "Simulation"
+    ]
+  },
+  "first-matching-character-from-both-ends": {
+    "questionId": "4264",
+    "title": "First Matching Character From Both Ends",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Two Pointers",
+      "String"
+    ]
+  },
+  "minimum-average-difference": {
+    "questionId": "2342",
+    "title": "Minimum Average Difference",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Prefix Sum"
+    ]
+  },
+  "maximum-number-of-items-from-sale-i": {
+    "questionId": "3742",
+    "title": "Maximum Number of Items From Sale I",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Dynamic Programming",
+      "Greedy"
+    ]
+  },
+  "stone-removal-game": {
+    "questionId": "3625",
+    "title": "Stone Removal Game",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Math",
+      "Simulation"
+    ]
+  },
+  "find-subtree-sizes-after-changes": {
+    "questionId": "3576",
+    "title": "Find Subtree Sizes After Changes",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Tree",
+      "Depth-First Search"
+    ]
+  },
+  "minimum-number-of-changes-to-make-binary-string-beautiful": {
+    "questionId": "3174",
+    "title": "Minimum Number of Changes to Make Binary String Beautiful",
+    "difficulty": "Medium",
+    "topicTags": [
+      "String"
+    ]
+  },
+  "number-of-sub-arrays-with-odd-sum": {
+    "questionId": "1631",
+    "title": "Number of Sub-arrays With Odd Sum",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Math",
+      "Dynamic Programming",
+      "Prefix Sum"
+    ]
+  },
+  "minimum-positive-sum-subarray": {
+    "questionId": "3644",
+    "title": "Minimum Positive Sum Subarray ",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Array",
+      "Sliding Window",
+      "Prefix Sum"
+    ]
+  },
+  "count-non-decreasing-subarrays-after-k-operations": {
+    "questionId": "3674",
+    "title": "Count Non-Decreasing Subarrays After K Operations",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Array",
+      "Stack",
+      "Segment Tree",
+      "Queue",
+      "Sliding Window",
+      "Monotonic Stack",
+      "Monotonic Queue"
+    ]
+  },
+  "longest-strictly-increasing-or-strictly-decreasing-subarray": {
+    "questionId": "3372",
+    "title": "Longest Strictly Increasing or Strictly Decreasing Subarray",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Array"
+    ]
+  },
+  "climbing-stairs-ii": {
+    "questionId": "4041",
+    "title": "Climbing Stairs II",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  "find-invalid-ip-addresses": {
+    "questionId": "3792",
+    "title": "Find Invalid IP Addresses",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Database"
+    ]
+  },
+  "longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+    "questionId": "4098",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  "maximum-product-of-three-elements-after-one-replacement": {
+    "questionId": "4101",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Math",
+      "Greedy",
+      "Sorting"
+    ]
+  },
+  "find-all-groups-of-farmland": {
+    "questionId": "2103",
+    "title": "Find All Groups of Farmland",
+    "difficulty": "Medium",
+    "topicTags": [
+      "Array",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Matrix"
+    ]
+  },
+  "replace-all-digits-with-characters": {
+    "questionId": "1954",
+    "title": "Replace All Digits with Characters",
+    "difficulty": "Easy",
+    "topicTags": [
+      "String"
+    ]
+  },
+  "frog-jump": {
+    "questionId": "403",
+    "title": "Frog Jump",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Array",
+      "Dynamic Programming"
+    ]
+  },
+  "minimum-partition-score": {
+    "questionId": "4121",
+    "title": "Minimum Partition Score",
+    "difficulty": "Hard",
+    "topicTags": [
+      "Array",
+      "Binary Search",
+      "Divide and Conquer",
+      "Dynamic Programming",
+      "Queue",
+      "Prefix Sum",
+      "Monotonic Queue"
+    ]
+  },
+  "lexicographically-smallest-palindrome": {
+    "questionId": "2816",
+    "title": "Lexicographically Smallest Palindrome",
+    "difficulty": "Easy",
+    "topicTags": [
+      "Two Pointers",
+      "String",
+      "Greedy"
+    ]
   }
 }
