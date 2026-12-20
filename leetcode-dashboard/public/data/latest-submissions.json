@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "collectedAt": "2026-12-20T01:45:59.343151+05:30",
+  "date": "2026-12-21",
+  "collectedAt": "2026-12-21T02:04:53.640403+05:30",
   "students": {
     "310625150001": {
       "username": "Aadhithiya_10",
@@ -5570,7 +5570,7 @@
       "name": "Nevin Derrick J",
       "department": "II CSD A",
       "streak": 4,
-      "totalActiveDays": 32,
+      "totalActiveDays": 33,
       "calendarCounts": {
         "1783555200": 14,
         "1784505600": 23,
@@ -5603,9 +5603,19 @@
         "1797206400": 6,
         "1797292800": 2,
         "1797465600": 2,
-        "1797552000": 1
+        "1797552000": 1,
+        "1797724800": 1
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221220050",
+          "title": "Contains Duplicate II",
+          "titleSlug": "contains-duplicate-ii",
+          "timestamp": 1797774276,
+          "date": "2026-12-20",
+          "time": "19:14:36",
+          "language": "java"
+        },
         {
           "id": "2219607195",
           "title": "Valid Anagram",
@@ -5775,15 +5785,6 @@
           "timestamp": 1789572604,
           "date": "2026-09-16",
           "time": "21:00:04",
-          "language": "cpp"
-        },
-        {
-          "id": "2143469157",
-          "title": "Add Two Integers",
-          "titleSlug": "add-two-integers",
-          "timestamp": 1789548430,
-          "date": "2026-09-16",
-          "time": "14:17:10",
           "language": "cpp"
         }
       ]
@@ -8152,7 +8153,7 @@
       "name": "Sandhya S",
       "department": "II CSD A",
       "streak": 14,
-      "totalActiveDays": 96,
+      "totalActiveDays": 97,
       "calendarCounts": {
         "1767398400": 2,
         "1767484800": 4,
@@ -8249,9 +8250,28 @@
         "1797292800": 1,
         "1797465600": 1,
         "1797552000": 1,
-        "1797638400": 1
+        "1797638400": 1,
+        "1797724800": 3
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221245429",
+          "title": "Find Peak Element",
+          "titleSlug": "find-peak-element",
+          "timestamp": 1797776890,
+          "date": "2026-12-20",
+          "time": "19:58:10",
+          "language": "python"
+        },
+        {
+          "id": "2221019392",
+          "title": "Maximum Product Subarray",
+          "titleSlug": "maximum-product-subarray",
+          "timestamp": 1797749328,
+          "date": "2026-12-20",
+          "time": "12:18:48",
+          "language": "python"
+        },
         {
           "id": "2220652385",
           "title": "Largest Number",
@@ -8412,24 +8432,6 @@
           "timestamp": 1792507514,
           "date": "2026-10-20",
           "time": "20:15:14",
-          "language": "python"
-        },
-        {
-          "id": "2171451724",
-          "title": "Longest Substring Without Repeating Characters",
-          "titleSlug": "longest-substring-without-repeating-characters",
-          "timestamp": 1791913138,
-          "date": "2026-10-13",
-          "time": "23:08:58",
-          "language": "python"
-        },
-        {
-          "id": "2169400184",
-          "title": "Longest Valid Parentheses",
-          "titleSlug": "longest-valid-parentheses",
-          "timestamp": 1791732135,
-          "date": "2026-10-11",
-          "time": "20:52:15",
           "language": "python"
         }
       ]
@@ -9717,7 +9719,7 @@
       "name": "Subhapriyan S",
       "department": "II CSD A",
       "streak": 15,
-      "totalActiveDays": 105,
+      "totalActiveDays": 106,
       "calendarCounts": {
         "1778803200": 1,
         "1778889600": 1,
@@ -9823,9 +9825,37 @@
         "1797292800": 1,
         "1797379200": 2,
         "1797465600": 3,
-        "1797552000": 3
+        "1797552000": 3,
+        "1797724800": 3
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221213358",
+          "title": "Number of Students Doing Homework at a Given Time",
+          "titleSlug": "number-of-students-doing-homework-at-a-given-time",
+          "timestamp": 1797773597,
+          "date": "2026-12-20",
+          "time": "19:03:17",
+          "language": "java"
+        },
+        {
+          "id": "2221212981",
+          "title": "Make Two Arrays Equal by Reversing Subarrays",
+          "titleSlug": "make-two-arrays-equal-by-reversing-subarrays",
+          "timestamp": 1797773560,
+          "date": "2026-12-20",
+          "time": "19:02:40",
+          "language": "java"
+        },
+        {
+          "id": "2221212535",
+          "title": "Destination City",
+          "titleSlug": "destination-city",
+          "timestamp": 1797773517,
+          "date": "2026-12-20",
+          "time": "19:01:57",
+          "language": "java"
+        },
         {
           "id": "2219870308",
           "title": "Search Insert Position",
@@ -9977,33 +10007,6 @@
           "timestamp": 1794300612,
           "date": "2026-11-10",
           "time": "14:20:12",
-          "language": "java"
-        },
-        {
-          "id": "2192432736",
-          "title": "Shortest Completing Word",
-          "titleSlug": "shortest-completing-word",
-          "timestamp": 1794222791,
-          "date": "2026-11-09",
-          "time": "16:43:11",
-          "language": "java"
-        },
-        {
-          "id": "2192432480",
-          "title": "Design HashMap",
-          "titleSlug": "design-hashmap",
-          "timestamp": 1794222757,
-          "date": "2026-11-09",
-          "time": "16:42:37",
-          "language": "java"
-        },
-        {
-          "id": "2191829146",
-          "title": "Most Common Word",
-          "titleSlug": "most-common-word",
-          "timestamp": 1794127549,
-          "date": "2026-11-08",
-          "time": "14:15:49",
           "language": "java"
         }
       ]
@@ -14040,7 +14043,7 @@
       "name": "Bharat Raj R",
       "department": "III CSD A",
       "streak": 28,
-      "totalActiveDays": 134,
+      "totalActiveDays": 135,
       "calendarCounts": {
         "1769299200": 3,
         "1769385600": 1,
@@ -14175,9 +14178,19 @@
         "1796947200": 2,
         "1797206400": 1,
         "1797552000": 2,
-        "1797638400": 1
+        "1797638400": 1,
+        "1797724800": 1
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221276092",
+          "title": "Sum of Subarray Ranges",
+          "titleSlug": "sum-of-subarray-ranges",
+          "timestamp": 1797780068,
+          "date": "2026-12-20",
+          "time": "20:51:08",
+          "language": "java"
+        },
         {
           "id": "2220706524",
           "title": "Check If String Is a Prefix of Array",
@@ -14347,15 +14360,6 @@
           "timestamp": 1795399102,
           "date": "2026-11-23",
           "time": "07:28:22",
-          "language": "java"
-        },
-        {
-          "id": "2201363798",
-          "title": "Check if All A's Appears Before All B's",
-          "titleSlug": "check-if-all-as-appears-before-all-bs",
-          "timestamp": 1795362502,
-          "date": "2026-11-22",
-          "time": "21:18:22",
           "language": "java"
         }
       ]
@@ -18142,7 +18146,7 @@
       "name": "S.Naveen kumar",
       "department": "III CSD A",
       "streak": 14,
-      "totalActiveDays": 124,
+      "totalActiveDays": 125,
       "calendarCounts": {
         "1769990400": 5,
         "1770163200": 29,
@@ -18267,9 +18271,19 @@
         "1797120000": 3,
         "1797292800": 2,
         "1797552000": 1,
-        "1797638400": 1
+        "1797638400": 1,
+        "1797724800": 1
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221310963",
+          "title": "Sum of Subarray Ranges",
+          "titleSlug": "sum-of-subarray-ranges",
+          "timestamp": 1797783418,
+          "date": "2026-12-20",
+          "time": "21:46:58",
+          "language": "java"
+        },
         {
           "id": "2220673744",
           "title": "Check If String Is a Prefix of Array",
@@ -18439,15 +18453,6 @@
           "timestamp": 1795619318,
           "date": "2026-11-25",
           "time": "20:38:38",
-          "language": "java"
-        },
-        {
-          "id": "2203298986",
-          "title": "Smallest Unique Subarray",
-          "titleSlug": "smallest-unique-subarray",
-          "timestamp": 1795619221,
-          "date": "2026-11-25",
-          "time": "20:37:01",
           "language": "java"
         }
       ]
@@ -21906,7 +21911,7 @@
       "name": "Shreya V",
       "department": "III CSD A",
       "streak": 17,
-      "totalActiveDays": 156,
+      "totalActiveDays": 157,
       "calendarCounts": {
         "1767312000": 3,
         "1767484800": 1,
@@ -22063,9 +22068,28 @@
         "1797206400": 2,
         "1797292800": 2,
         "1797552000": 9,
-        "1797638400": 2
+        "1797638400": 2,
+        "1797724800": 3
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221055229",
+          "title": "Exchange Seats",
+          "titleSlug": "exchange-seats",
+          "timestamp": 1797753658,
+          "date": "2026-12-20",
+          "time": "13:30:58",
+          "language": "mysql"
+        },
+        {
+          "id": "2221025773",
+          "title": "Total Character Score",
+          "titleSlug": "total-character-score",
+          "timestamp": 1797750045,
+          "date": "2026-12-20",
+          "time": "12:30:45",
+          "language": "java"
+        },
         {
           "id": "2220289684",
           "title": "Find the Duplicate Number",
@@ -22226,24 +22250,6 @@
           "timestamp": 1791729989,
           "date": "2026-10-11",
           "time": "20:16:29",
-          "language": "java"
-        },
-        {
-          "id": "2169315256",
-          "title": "Design Circular Queue",
-          "titleSlug": "design-circular-queue",
-          "timestamp": 1791726403,
-          "date": "2026-10-11",
-          "time": "19:16:43",
-          "language": "java"
-        },
-        {
-          "id": "2168991796",
-          "title": "Merge Two Sorted Lists",
-          "titleSlug": "merge-two-sorted-lists",
-          "timestamp": 1791700347,
-          "date": "2026-10-11",
-          "time": "12:02:27",
           "language": "java"
         }
       ]
@@ -23916,7 +23922,7 @@
       "name": "Thiruvengadam D",
       "department": "III CSD A",
       "streak": 18,
-      "totalActiveDays": 129,
+      "totalActiveDays": 130,
       "calendarCounts": {
         "1767744000": 5,
         "1768089600": 22,
@@ -24046,9 +24052,19 @@
         "1797379200": 2,
         "1797465600": 4,
         "1797552000": 1,
-        "1797638400": 1
+        "1797638400": 1,
+        "1797724800": 1
       },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2221313721",
+          "title": "Sum of Subarray Ranges",
+          "titleSlug": "sum-of-subarray-ranges",
+          "timestamp": 1797783673,
+          "date": "2026-12-20",
+          "time": "21:51:13",
+          "language": "java"
+        },
         {
           "id": "2220372338",
           "title": "Check If String Is a Prefix of Array",
@@ -24218,15 +24234,6 @@
           "timestamp": 1796743801,
           "date": "2026-12-08",
           "time": "21:00:01",
-          "language": "java"
-        },
-        {
-          "id": "2212457579",
-          "title": "Resulting String After Adjacent Removals",
-          "titleSlug": "resulting-string-after-adjacent-removals",
-          "timestamp": 1796743721,
-          "date": "2026-12-08",
-          "time": "20:58:41",
           "language": "java"
         }
       ]
