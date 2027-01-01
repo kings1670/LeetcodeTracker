@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "collectedAt": "2027-01-01T04:09:35.955312+05:30",
+  "date": "2027-01-02",
+  "collectedAt": "2027-01-02T04:13:44.317269+05:30",
   "students": {
     "310625150001": {
       "username": "Aadhithiya_10",
@@ -6711,10 +6711,21 @@
       "username": "Roshan_Murugu",
       "name": "Roshan M",
       "department": "II CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229476352",
+          "title": "Majority Element",
+          "titleSlug": "majority-element",
+          "timestamp": 1798809252,
+          "date": "2027-01-01",
+          "time": "18:44:12",
+          "language": "python3"
+        },
         {
           "id": "2228387038",
           "title": "Maximum Number of Balloons",
@@ -6884,15 +6895,6 @@
           "timestamp": 1796662558,
           "date": "2026-12-07",
           "time": "22:25:58",
-          "language": "python3"
-        },
-        {
-          "id": "2209936670",
-          "title": "Group Anagrams",
-          "titleSlug": "group-anagrams",
-          "timestamp": 1796469384,
-          "date": "2026-12-05",
-          "time": "16:46:24",
           "language": "python3"
         }
       ]
@@ -7707,10 +7709,48 @@
       "username": "saravana_tanjiro",
       "name": "Saravanakumar V",
       "department": "II CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 5
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229445737",
+          "title": "Majority Element II",
+          "titleSlug": "majority-element-ii",
+          "timestamp": 1798806250,
+          "date": "2027-01-01",
+          "time": "17:54:10",
+          "language": "python3"
+        },
+        {
+          "id": "2229440028",
+          "title": "Maximum Product Subarray",
+          "titleSlug": "maximum-product-subarray",
+          "timestamp": 1798805606,
+          "date": "2027-01-01",
+          "time": "17:43:26",
+          "language": "python3"
+        },
+        {
+          "id": "2229427233",
+          "title": "Maximum Subarray",
+          "titleSlug": "maximum-subarray",
+          "timestamp": 1798804166,
+          "date": "2027-01-01",
+          "time": "17:19:26",
+          "language": "python3"
+        },
+        {
+          "id": "2229408320",
+          "title": "Majority Element",
+          "titleSlug": "majority-element",
+          "timestamp": 1798801962,
+          "date": "2027-01-01",
+          "time": "16:42:42",
+          "language": "python3"
+        },
         {
           "id": "2220467034",
           "title": "Check If String Is a Prefix of Array",
@@ -7853,42 +7893,6 @@
           "timestamp": 1793721690,
           "date": "2026-11-03",
           "time": "21:31:30",
-          "language": "python3"
-        },
-        {
-          "id": "2188728549",
-          "title": "Remove Duplicates from Sorted List",
-          "titleSlug": "remove-duplicates-from-sorted-list",
-          "timestamp": 1793721649,
-          "date": "2026-11-03",
-          "time": "21:30:49",
-          "language": "python3"
-        },
-        {
-          "id": "2188727961",
-          "title": "Climbing Stairs",
-          "titleSlug": "climbing-stairs",
-          "timestamp": 1793721607,
-          "date": "2026-11-03",
-          "time": "21:30:07",
-          "language": "python3"
-        },
-        {
-          "id": "2188727161",
-          "title": "Add Binary",
-          "titleSlug": "add-binary",
-          "timestamp": 1793721544,
-          "date": "2026-11-03",
-          "time": "21:29:04",
-          "language": "python3"
-        },
-        {
-          "id": "2188726470",
-          "title": "Plus One",
-          "titleSlug": "plus-one",
-          "timestamp": 1793721490,
-          "date": "2026-11-03",
-          "time": "21:28:10",
           "language": "python3"
         }
       ]
@@ -8467,10 +8471,39 @@
       "username": "97QbZSL4Ed",
       "name": "Subhapriyan S",
       "department": "II CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 3
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229199921",
+          "title": "Last Stone Weight",
+          "titleSlug": "last-stone-weight",
+          "timestamp": 1798777094,
+          "date": "2027-01-01",
+          "time": "09:48:14",
+          "language": "java"
+        },
+        {
+          "id": "2229199724",
+          "title": "Matrix Cells in Distance Order",
+          "titleSlug": "matrix-cells-in-distance-order",
+          "timestamp": 1798777063,
+          "date": "2027-01-01",
+          "time": "09:47:43",
+          "language": "java"
+        },
+        {
+          "id": "2229199497",
+          "title": "Maximize Sum Of Array After K Negations",
+          "titleSlug": "maximize-sum-of-array-after-k-negations",
+          "timestamp": 1798777030,
+          "date": "2027-01-01",
+          "time": "09:47:10",
+          "language": "java"
+        },
         {
           "id": "2228532953",
           "title": "DI String Match",
@@ -8622,33 +8655,6 @@
           "timestamp": 1798260465,
           "date": "2026-12-26",
           "time": "10:17:45",
-          "language": "java"
-        },
-        {
-          "id": "2224912173",
-          "title": "Valid Sudoku",
-          "titleSlug": "valid-sudoku",
-          "timestamp": 1798260436,
-          "date": "2026-12-26",
-          "time": "10:17:16",
-          "language": "java"
-        },
-        {
-          "id": "2224404074",
-          "title": "Check If N and Its Double Exist",
-          "titleSlug": "check-if-n-and-its-double-exist",
-          "timestamp": 1798182633,
-          "date": "2026-12-25",
-          "time": "12:40:33",
-          "language": "java"
-        },
-        {
-          "id": "2224403707",
-          "title": "The K Weakest Rows in a Matrix",
-          "titleSlug": "the-k-weakest-rows-in-a-matrix",
-          "timestamp": 1798182593,
-          "date": "2026-12-25",
-          "time": "12:39:53",
           "language": "java"
         }
       ]
@@ -11317,10 +11323,21 @@
       "username": "alinbrasen08",
       "name": "A.Alin Brasen",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229169161",
+          "title": "Rotate Image",
+          "titleSlug": "rotate-image",
+          "timestamp": 1798770792,
+          "date": "2027-01-01",
+          "time": "08:03:12",
+          "language": "java"
+        },
         {
           "id": "2201450774",
           "title": "Check if All A's Appears Before All B's",
@@ -11490,15 +11507,6 @@
           "timestamp": 1792377701,
           "date": "2026-10-19",
           "time": "08:11:41",
-          "language": "java"
-        },
-        {
-          "id": "2175191230",
-          "title": "Number of Ways to Reorder Array to Get Same BST",
-          "titleSlug": "number-of-ways-to-reorder-array-to-get-same-bst",
-          "timestamp": 1792307430,
-          "date": "2026-10-18",
-          "time": "12:40:30",
           "language": "java"
         }
       ]
@@ -11697,10 +11705,39 @@
       "username": "Asmitha_05",
       "name": "C.A.Asmitha",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 3
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229702180",
+          "title": "House Robber",
+          "titleSlug": "house-robber",
+          "timestamp": 1798826086,
+          "date": "2027-01-01",
+          "time": "23:24:46",
+          "language": "java"
+        },
+        {
+          "id": "2229701583",
+          "title": "Word Frequency",
+          "titleSlug": "word-frequency",
+          "timestamp": 1798826047,
+          "date": "2027-01-01",
+          "time": "23:24:07",
+          "language": "bash"
+        },
+        {
+          "id": "2229700837",
+          "title": "Number of 1 Bits",
+          "titleSlug": "number-of-1-bits",
+          "timestamp": 1798826000,
+          "date": "2027-01-01",
+          "time": "23:23:20",
+          "language": "java"
+        },
         {
           "id": "2229076643",
           "title": "Find Center of Star Graph",
@@ -11853,33 +11890,6 @@
           "date": "2026-12-07",
           "time": "23:48:07",
           "language": "java"
-        },
-        {
-          "id": "2210999534",
-          "title": "Factorial Trailing Zeroes",
-          "titleSlug": "factorial-trailing-zeroes",
-          "timestamp": 1796582984,
-          "date": "2026-12-07",
-          "time": "00:19:44",
-          "language": "java"
-        },
-        {
-          "id": "2210258008",
-          "title": "Single Number II",
-          "titleSlug": "single-number-ii",
-          "timestamp": 1796493476,
-          "date": "2026-12-05",
-          "time": "23:27:56",
-          "language": "java"
-        },
-        {
-          "id": "2210257303",
-          "title": "Employees Earning More Than Their Managers",
-          "titleSlug": "employees-earning-more-than-their-managers",
-          "timestamp": 1796493413,
-          "date": "2026-12-05",
-          "time": "23:26:53",
-          "language": "mysql"
         }
       ]
     },
@@ -11887,10 +11897,21 @@
       "username": "Bharat_Raj_",
       "name": "Bharat Raj R",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229605943",
+          "title": "First Bad Version",
+          "titleSlug": "first-bad-version",
+          "timestamp": 1798819670,
+          "date": "2027-01-01",
+          "time": "21:37:50",
+          "language": "java"
+        },
         {
           "id": "2229051567",
           "title": "Find Center of Star Graph",
@@ -12060,15 +12081,6 @@
           "timestamp": 1796183666,
           "date": "2026-12-02",
           "time": "09:24:26",
-          "language": "java"
-        },
-        {
-          "id": "2207351732",
-          "title": "Ugly Number III",
-          "titleSlug": "ugly-number-iii",
-          "timestamp": 1796144564,
-          "date": "2026-12-01",
-          "time": "22:32:44",
           "language": "java"
         }
       ]
@@ -13734,18 +13746,20 @@
       "username": "Harikrishnan20060",
       "name": "V.Harikrishnan",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
         {
-          "id": "2228695850",
+          "id": "2229507832",
           "title": "Two Sum",
           "titleSlug": "two-sum",
-          "timestamp": 1798701579,
-          "date": "2026-12-31",
-          "time": "12:49:39",
-          "language": "python"
+          "timestamp": 1798811889,
+          "date": "2027-01-01",
+          "time": "19:28:09",
+          "language": "cpp"
         },
         {
           "id": "2226479433",
@@ -15254,10 +15268,21 @@
       "username": "Neraimathi1102",
       "name": "NERAIMATHI.K",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229666124",
+          "title": "Running Sum of 1d Array",
+          "titleSlug": "running-sum-of-1d-array",
+          "timestamp": 1798823723,
+          "date": "2027-01-01",
+          "time": "22:45:23",
+          "language": "java"
+        },
         {
           "id": "2204364965",
           "title": "Spiral Matrix",
@@ -15427,15 +15452,6 @@
           "timestamp": 1792868127,
           "date": "2026-10-25",
           "time": "00:25:27",
-          "language": "java"
-        },
-        {
-          "id": "2179871670",
-          "title": "Out of Boundary Paths",
-          "titleSlug": "out-of-boundary-paths",
-          "timestamp": 1792776186,
-          "date": "2026-10-23",
-          "time": "22:53:06",
           "language": "java"
         }
       ]
@@ -15833,10 +15849,30 @@
       "username": "Priyanka_2711",
       "name": "Priyanka S",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 2
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229573354",
+          "title": "Total Character Score",
+          "titleSlug": "total-character-score",
+          "timestamp": 1798817166,
+          "date": "2027-01-01",
+          "time": "20:56:06",
+          "language": "java"
+        },
+        {
+          "id": "2229572643",
+          "title": "Exchange Seats",
+          "titleSlug": "exchange-seats",
+          "timestamp": 1798817110,
+          "date": "2027-01-01",
+          "time": "20:55:10",
+          "language": "mysql"
+        },
         {
           "id": "2226020937",
           "title": "Invalid Tweets",
@@ -15997,24 +16033,6 @@
           "timestamp": 1790004572,
           "date": "2026-09-21",
           "time": "20:59:32",
-          "language": "java"
-        },
-        {
-          "id": "2147962698",
-          "title": "Convert Sorted Array to Binary Search Tree",
-          "titleSlug": "convert-sorted-array-to-binary-search-tree",
-          "timestamp": 1789926705,
-          "date": "2026-09-20",
-          "time": "23:21:45",
-          "language": "java"
-        },
-        {
-          "id": "2145925659",
-          "title": "Count Number of Nice Subarrays",
-          "titleSlug": "count-number-of-nice-subarrays",
-          "timestamp": 1789748838,
-          "date": "2026-09-18",
-          "time": "21:57:18",
           "language": "java"
         }
       ]
@@ -17733,9 +17751,11 @@
       "username": "_Shreya_1304",
       "name": "Shreya V",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
         {
           "id": "2225684843",
@@ -20773,10 +20793,21 @@
       "username": "sreekesavakumar",
       "name": "Kesav Kumar",
       "department": "III CSD A",
-      "streak": 0,
-      "totalActiveDays": 0,
-      "calendarCounts": {},
+      "streak": 1,
+      "totalActiveDays": 1,
+      "calendarCounts": {
+        "1798761600": 1
+      },
       "recentAcceptedSubmissions": [
+        {
+          "id": "2229628851",
+          "title": "First Bad Version",
+          "titleSlug": "first-bad-version",
+          "timestamp": 1798821287,
+          "date": "2027-01-01",
+          "time": "22:04:47",
+          "language": "java"
+        },
         {
           "id": "2185306820",
           "title": "Minimum Add to Make Parentheses Valid",
@@ -20947,15 +20978,6 @@
           "date": "2026-08-09",
           "time": "16:49:42",
           "language": "java"
-        },
-        {
-          "id": "2100254191",
-          "title": "Find Peak Element",
-          "titleSlug": "find-peak-element",
-          "timestamp": 1786273605,
-          "date": "2026-08-09",
-          "time": "16:36:45",
-          "language": "php"
         }
       ]
     }
